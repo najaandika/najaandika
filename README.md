@@ -16,7 +16,7 @@
       </p>
       <p>I build responsive, user-focused web applications with Laravel, React, and thoughtful UI design.</p>
       <p><strong>Information Systems Graduate</strong><br/>Bachelor's Degree · 2026</p>
-      <p><a href="https://www.najaandika.my.id/#projects">View My Work ↗</a> &nbsp;·&nbsp; <a href="https://cv-naja-andika.figma.site/">View CV ↗</a></p>
+      <p><a href="https://www.najaandika.my.id/projects/">View My Work ↗</a> &nbsp;·&nbsp; <a href="https://cv-naja-andika.figma.site/">View CV ↗</a></p>
     </td>
     <td width="36%" align="right" valign="middle">
       <a href="https://www.najaandika.my.id/" title="Visit Naja Andika's portfolio">
@@ -59,14 +59,14 @@ I value maintainable code, clear user flows, responsive layouts, and interfaces 
       <strong>AC &amp; Electronics Service Website</strong><br />
       Responsive service website with streamlined service discovery and WhatsApp booking.<br />
       <sub>Astro · Tailwind CSS · Responsive UI</sub><br />
-      <a href="https://ac-service-website-one.vercel.app/">Live preview ↗</a>
+      <a href="https://ac-service-website-one.vercel.app/">Live preview ↗</a> &middot; <a href="https://www.najaandika.my.id/projects/ac-service/">Case study ↗</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://jblstore.vercel.app/"><img src="https://www.najaandika.my.id/images/project-jbl-960.webp" width="100%" alt="JBL Concept Store audio storefront laptop mockup" /></a>
       <strong>JBL Concept Store — Interactive Audio Storefront</strong><br />
       Immersive audio shopping concept with WebGL motion, product galleries, and simulated cart and checkout flows.<br />
       <sub>React · Vite · GSAP · WebGL</sub><br />
-      <a href="https://jblstore.vercel.app/">Live preview ↗</a>
+      <a href="https://jblstore.vercel.app/">Live preview ↗</a> &middot; <a href="https://www.najaandika.my.id/projects/jbl-concept-store/">Case study ↗</a>
     </td>
   </tr>
   <tr>
@@ -75,14 +75,14 @@ I value maintainable code, clear user flows, responsive layouts, and interfaces 
       <strong>LINEUP — Editorial Fashion Storefront</strong><br />
       Runway-inspired fashion storefront with curated collections, product colourways, wishlist, and cart interactions.<br />
       <sub>React · TypeScript · React Router · Zustand</sub><br />
-      <a href="https://line-up-store.vercel.app/">Live preview ↗</a>
+      <a href="https://line-up-store.vercel.app/">Live preview ↗</a> &middot; <a href="https://www.najaandika.my.id/projects/lineup/">Case study ↗</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.najaandika.my.id/#projects"><img src="https://www.najaandika.my.id/images/project-pos-optimized.webp" width="100%" alt="Restaurant POS and QR table ordering project preview" /></a>
+      <a href="https://www.najaandika.my.id/projects/food-pos/"><img src="https://www.najaandika.my.id/images/project-pos-optimized.webp" width="100%" alt="Restaurant POS and QR table ordering project preview" /></a>
       <strong>POS Counter &amp; QR Table Ordering</strong><br />
       Restaurant POS with QR self-ordering, kitchen queues, and owner workflows.<br />
       <sub>Laravel · React · TypeScript · MySQL</sub><br />
-      <a href="https://www.najaandika.my.id/#projects">In development · Case study ↗</a>
+      <a href="https://www.najaandika.my.id/projects/food-pos/">In development · Case study ↗</a>
     </td>
   </tr>
 </table>
@@ -96,7 +96,7 @@ I value maintainable code, clear user flows, responsive layouts, and interfaces 
   </p>
 </details>
 
-<p align="right"><a href="https://www.najaandika.my.id/#projects">Explore all projects ↗</a></p>
+<p align="right"><a href="https://www.najaandika.my.id/projects/">Explore all projects ↗</a></p>
 
 ---
 
@@ -315,7 +315,7 @@ I value maintainable code, clear user flows, responsive layouts, and interfaces 
 
 <p align="center">
   <a href="https://www.najaandika.my.id/" title="Portfolio"><img src="./profile/favicon.svg" width="42" height="42" alt="Naja Andika portfolio favicon" /></a>&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/naja-andika-447234317" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=light" width="42" height="42" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/naja-andika/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=light" width="42" height="42" alt="LinkedIn" /></a>&nbsp;&nbsp;
   <a href="https://www.credly.com/users/naja-andika" title="Credly — verified badges"><img src="./profile/credly.svg" width="42" height="42" alt="Credly badges" /></a>&nbsp;&nbsp;
   <a href="mailto:naja.andika3000@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail&theme=light" width="42" height="42" alt="Email" /></a>
 </p>
